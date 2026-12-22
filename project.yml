@@ -1,0 +1,86 @@
+name: Duobao
+options:
+  bundleIdPrefix: com.yourname
+  deploymentTarget:
+    macOS: "27.0"
+  xcodeVersion: "27.0"
+  createIntermediateGroups: true
+  defaultConfig: Debug
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    ARCHS: arm64
+    ONLY_ACTIVE_ARCH: YES
+    MACOSX_DEPLOYMENT_TARGET: "27.0"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    PRODUCT_NAME: Duobao
+    ENABLE_HARDENED_RUNTIME: NO
+    CODE_SIGN_STYLE: Automatic
+
+packages:
+  DuobaoCore:
+    path: Packages/DuobaoCore
+  DuobaoScreenshot:
+    path: Packages/DuobaoScreenshot
+  DuobaoDownloader:
+    path: Packages/DuobaoDownloader
+  DuobaoPublisher:
+    path: Packages/DuobaoPublisher
+
+targets:
+  Duobao:
+    type: application
+    platform: macOS
+    deploymentTarget: "27.0"
+    sources:
+      - path: Duobao
+        excludes:
+          - "**/*.entitlements"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yourname.duobao
+        INFOPLIST_FILE: Duobao/Resources/Info.plist
+        CODE_SIGN_ENTITLEMENTS: Duobao/Resources/Duobao.entitlements
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        COMBINE_HIDPI_IMAGES: YES
+        LD_RUNPATH_SEARCH_PATHS:
+          - "$(inherited)"
+          - "@executable_path/../Frameworks"
+    dependencies:
+      - package: DuobaoCore
+      - package: DuobaoScreenshot
+      - package: DuobaoDownloader
+      - package: DuobaoPublisher
+
+  DuobaoTests:
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: "27.0"
+    sources:
+      - path: DuobaoTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yourname.duobao.tests
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Duobao.app/Contents/MacOS/Duobao"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+    dependencies:
+      - target: Duobao
+      - package: DuobaoCore
+
+schemes:
+  Duobao:
+    build:
+      targets:
+        Duobao: all
+        DuobaoTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - DuobaoTests
+    archive:
+      config: Release

@@ -1,0 +1,561 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		16E9CF29A46F6E94DB5370A9 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6909A00F144079601CC1B32 /* SettingsView.swift */; };
+		1FF4E0E38820711780AB52EF /* DuobaoApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82D0BCCB892EAF4BC5449619 /* DuobaoApp.swift */; };
+		2D9AF49333C0EB2C9FD2D61B /* DuobaoScreenshot in Frameworks */ = {isa = PBXBuildFile; productRef = B51F7DACD2E317265975D3F9 /* DuobaoScreenshot */; };
+		3805D5D4E46DC9C2BAE6F4DB /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F816826705058D5558E7046 /* AppCoordinator.swift */; };
+		737E8C5B204C1C400D429504 /* ModuleRegistryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D80456674128D0E367564A27 /* ModuleRegistryTests.swift */; };
+		7BCD88D12E2847235896BF0A /* MenuBarDropdownView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5CC29BD02B3D57EACE5F3C5C /* MenuBarDropdownView.swift */; };
+		A042C8897E8C568C5B8B613F /* LauncherWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4E9A3B671DB74DE771811BFD /* LauncherWindowView.swift */; };
+		A4363A411B5C51D3553C78C4 /* DuobaoPublisher in Frameworks */ = {isa = PBXBuildFile; productRef = 6B73E912FAB12B885221B807 /* DuobaoPublisher */; };
+		AD5671D3D8AA34375C110156 /* DuobaoCore in Frameworks */ = {isa = PBXBuildFile; productRef = 8251673C1E3E51510CFCF5B7 /* DuobaoCore */; };
+		CE24AD31BF81F9D91BA65170 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FB7570C0832E7F62EE0856A8 /* Assets.xcassets */; };
+		D923F692464C8AE28464C84E /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D6E95320FF811F1B3696882 /* AppDelegate.swift */; };
+		E182EF2FDBF711701695F08A /* DuobaoCore in Frameworks */ = {isa = PBXBuildFile; productRef = 7B8E7B4106425F06A1AC1BBB /* DuobaoCore */; };
+		EEC4133C411843F1741C93AE /* DuobaoDownloader in Frameworks */ = {isa = PBXBuildFile; productRef = 335E95503015F27F3ECDD9F9 /* DuobaoDownloader */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4415FD06CD2398C300ABF4B8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 4D84F6FC7BCD5AD32E3F5405 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E73E9928AC954CC7CEDEDDB4;
+			remoteInfo = Duobao;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0A76E3F0901C771F94FE7662 /* DuobaoDownloader */ = {isa = PBXFileReference; lastKnownFileType = folder; name = DuobaoDownloader; path = Packages/DuobaoDownloader; sourceTree = SOURCE_ROOT; };
+		1BD9DE78B865BD9C4B3C1C9D /* DuobaoPublisher */ = {isa = PBXFileReference; lastKnownFileType = folder; name = DuobaoPublisher; path = Packages/DuobaoPublisher; sourceTree = SOURCE_ROOT; };
+		1F816826705058D5558E7046 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
+		2A518E50921F6F67CC4C7527 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		4E9A3B671DB74DE771811BFD /* LauncherWindowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LauncherWindowView.swift; sourceTree = "<group>"; };
+		5CC29BD02B3D57EACE5F3C5C /* MenuBarDropdownView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MenuBarDropdownView.swift; sourceTree = "<group>"; };
+		7D6E95320FF811F1B3696882 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		82D0BCCB892EAF4BC5449619 /* DuobaoApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuobaoApp.swift; sourceTree = "<group>"; };
+		8E1B3D1E65E0A3614951AD88 /* DuobaoTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = DuobaoTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8F021D8079E88949961FE2A6 /* Duobao.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Duobao.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9FF7D9D34B8FEF679E429558 /* DuobaoScreenshot */ = {isa = PBXFileReference; lastKnownFileType = folder; name = DuobaoScreenshot; path = Packages/DuobaoScreenshot; sourceTree = SOURCE_ROOT; };
+		D6909A00F144079601CC1B32 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		D80456674128D0E367564A27 /* ModuleRegistryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModuleRegistryTests.swift; sourceTree = "<group>"; };
+		FB7570C0832E7F62EE0856A8 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FE23E508A567A7CDDA6A0996 /* DuobaoCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = DuobaoCore; path = Packages/DuobaoCore; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9496975BC0E947C49A169E89 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E182EF2FDBF711701695F08A /* DuobaoCore in Frameworks */,
+				2D9AF49333C0EB2C9FD2D61B /* DuobaoScreenshot in Frameworks */,
+				EEC4133C411843F1741C93AE /* DuobaoDownloader in Frameworks */,
+				A4363A411B5C51D3553C78C4 /* DuobaoPublisher in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F65D05A5C4B116A14D15CF6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AD5671D3D8AA34375C110156 /* DuobaoCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		00D709C5C7153B320493C6E8 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				FE23E508A567A7CDDA6A0996 /* DuobaoCore */,
+				0A76E3F0901C771F94FE7662 /* DuobaoDownloader */,
+				1BD9DE78B865BD9C4B3C1C9D /* DuobaoPublisher */,
+				9FF7D9D34B8FEF679E429558 /* DuobaoScreenshot */,
+			);
+			path = Packages;
+			sourceTree = "<group>";
+		};
+		05F980EB262F65F92F2802A5 /* Duobao */ = {
+			isa = PBXGroup;
+			children = (
+				78B9AC1461895AFE76F648D5 /* App */,
+				E14FF4D8F8B43B62FDFB55F2 /* Resources */,
+				B9AB6C3E9AAA6650690B06F1 /* UI */,
+			);
+			path = Duobao;
+			sourceTree = "<group>";
+		};
+		0D79931392C79B0C2AABC908 = {
+			isa = PBXGroup;
+			children = (
+				05F980EB262F65F92F2802A5 /* Duobao */,
+				2E5CAE39E1D603EF864FA4D2 /* DuobaoTests */,
+				00D709C5C7153B320493C6E8 /* Packages */,
+				A29C1A0B83AC4C2620118D93 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		2E5CAE39E1D603EF864FA4D2 /* DuobaoTests */ = {
+			isa = PBXGroup;
+			children = (
+				D80456674128D0E367564A27 /* ModuleRegistryTests.swift */,
+			);
+			path = DuobaoTests;
+			sourceTree = "<group>";
+		};
+		78B9AC1461895AFE76F648D5 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1F816826705058D5558E7046 /* AppCoordinator.swift */,
+				7D6E95320FF811F1B3696882 /* AppDelegate.swift */,
+				82D0BCCB892EAF4BC5449619 /* DuobaoApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A29C1A0B83AC4C2620118D93 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8F021D8079E88949961FE2A6 /* Duobao.app */,
+				8E1B3D1E65E0A3614951AD88 /* DuobaoTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B9AB6C3E9AAA6650690B06F1 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				4E9A3B671DB74DE771811BFD /* LauncherWindowView.swift */,
+				5CC29BD02B3D57EACE5F3C5C /* MenuBarDropdownView.swift */,
+				D6909A00F144079601CC1B32 /* SettingsView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		E14FF4D8F8B43B62FDFB55F2 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				FB7570C0832E7F62EE0856A8 /* Assets.xcassets */,
+				2A518E50921F6F67CC4C7527 /* Info.plist */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3946C701E4B92C5272893900 /* DuobaoTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3A9DC0DDD1E038F064D0E568 /* Build configuration list for PBXNativeTarget "DuobaoTests" */;
+			buildPhases = (
+				8BB6263981F37EBB2BEB69DD /* Sources */,
+				F65D05A5C4B116A14D15CF6B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				91C5568179617BC030B50BFB /* PBXTargetDependency */,
+			);
+			name = DuobaoTests;
+			packageProductDependencies = (
+				8251673C1E3E51510CFCF5B7 /* DuobaoCore */,
+			);
+			productName = DuobaoTests;
+			productReference = 8E1B3D1E65E0A3614951AD88 /* DuobaoTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		E73E9928AC954CC7CEDEDDB4 /* Duobao */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 742C4C0B03F6C94B84F8BD7F /* Build configuration list for PBXNativeTarget "Duobao" */;
+			buildPhases = (
+				0F0E23872202D97342C64788 /* Sources */,
+				5942FA176C7CA80BC7B44DEE /* Resources */,
+				9496975BC0E947C49A169E89 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Duobao;
+			packageProductDependencies = (
+				7B8E7B4106425F06A1AC1BBB /* DuobaoCore */,
+				B51F7DACD2E317265975D3F9 /* DuobaoScreenshot */,
+				335E95503015F27F3ECDD9F9 /* DuobaoDownloader */,
+				6B73E912FAB12B885221B807 /* DuobaoPublisher */,
+			);
+			productName = Duobao;
+			productReference = 8F021D8079E88949961FE2A6 /* Duobao.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		4D84F6FC7BCD5AD32E3F5405 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					3946C701E4B92C5272893900 = {
+						ProvisioningStyle = Automatic;
+					};
+					E73E9928AC954CC7CEDEDDB4 = {
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 6FC7B2CA8041F3ED2FED6768 /* Build configuration list for PBXProject "Duobao" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 0D79931392C79B0C2AABC908;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				82EBCE7C5E898455ADFC6FD5 /* XCLocalSwiftPackageReference "Packages/DuobaoCore" */,
+				A1A5DE07E698B0614DC895FD /* XCLocalSwiftPackageReference "Packages/DuobaoDownloader" */,
+				FD1CAAF500F2A56DEC73A91B /* XCLocalSwiftPackageReference "Packages/DuobaoPublisher" */,
+				5F437CC516E76841225095E6 /* XCLocalSwiftPackageReference "Packages/DuobaoScreenshot" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = A29C1A0B83AC4C2620118D93 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E73E9928AC954CC7CEDEDDB4 /* Duobao */,
+				3946C701E4B92C5272893900 /* DuobaoTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5942FA176C7CA80BC7B44DEE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CE24AD31BF81F9D91BA65170 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0F0E23872202D97342C64788 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3805D5D4E46DC9C2BAE6F4DB /* AppCoordinator.swift in Sources */,
+				D923F692464C8AE28464C84E /* AppDelegate.swift in Sources */,
+				1FF4E0E38820711780AB52EF /* DuobaoApp.swift in Sources */,
+				A042C8897E8C568C5B8B613F /* LauncherWindowView.swift in Sources */,
+				7BCD88D12E2847235896BF0A /* MenuBarDropdownView.swift in Sources */,
+				16E9CF29A46F6E94DB5370A9 /* SettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8BB6263981F37EBB2BEB69DD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				737E8C5B204C1C400D429504 /* ModuleRegistryTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		91C5568179617BC030B50BFB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E73E9928AC954CC7CEDEDDB4 /* Duobao */;
+			targetProxy = 4415FD06CD2398C300ABF4B8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		257E005844A530388D9426F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = Duobao;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		584718B65719D7DEA54FA124 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.duobao.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Duobao.app/Contents/MacOS/Duobao";
+			};
+			name = Debug;
+		};
+		6BC63428C5A07F251D6E119D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.duobao.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Duobao.app/Contents/MacOS/Duobao";
+			};
+			name = Release;
+		};
+		883CDD80E3DA0C3A2FCB3125 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Duobao/Resources/Duobao.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Duobao/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.duobao;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		9F137E7819A892C9932CB054 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Duobao/Resources/Duobao.entitlements;
+				COMBINE_HIDPI_IMAGES = YES;
+				INFOPLIST_FILE = Duobao/Resources/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourname.duobao;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		D05D290C4570EE8CC8D16D18 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = arm64;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 27.0;
+				MARKETING_VERSION = 0.1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = Duobao;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3A9DC0DDD1E038F064D0E568 /* Build configuration list for PBXNativeTarget "DuobaoTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				584718B65719D7DEA54FA124 /* Debug */,
+				6BC63428C5A07F251D6E119D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		6FC7B2CA8041F3ED2FED6768 /* Build configuration list for PBXProject "Duobao" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D05D290C4570EE8CC8D16D18 /* Debug */,
+				257E005844A530388D9426F7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		742C4C0B03F6C94B84F8BD7F /* Build configuration list for PBXNativeTarget "Duobao" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				883CDD80E3DA0C3A2FCB3125 /* Debug */,
+				9F137E7819A892C9932CB054 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		5F437CC516E76841225095E6 /* XCLocalSwiftPackageReference "Packages/DuobaoScreenshot" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/DuobaoScreenshot;
+		};
+		82EBCE7C5E898455ADFC6FD5 /* XCLocalSwiftPackageReference "Packages/DuobaoCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/DuobaoCore;
+		};
+		A1A5DE07E698B0614DC895FD /* XCLocalSwiftPackageReference "Packages/DuobaoDownloader" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/DuobaoDownloader;
+		};
+		FD1CAAF500F2A56DEC73A91B /* XCLocalSwiftPackageReference "Packages/DuobaoPublisher" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/DuobaoPublisher;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		335E95503015F27F3ECDD9F9 /* DuobaoDownloader */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DuobaoDownloader;
+		};
+		6B73E912FAB12B885221B807 /* DuobaoPublisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DuobaoPublisher;
+		};
+		7B8E7B4106425F06A1AC1BBB /* DuobaoCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DuobaoCore;
+		};
+		8251673C1E3E51510CFCF5B7 /* DuobaoCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DuobaoCore;
+		};
+		B51F7DACD2E317265975D3F9 /* DuobaoScreenshot */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = DuobaoScreenshot;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 4D84F6FC7BCD5AD32E3F5405 /* Project object */;
+}
